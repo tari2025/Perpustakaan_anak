@@ -1,0 +1,76 @@
+<?php
+$host = "localhost";
+$user = "root";
+$pass = "";
+$db = "wonderland_kids";
+$port = "3307";
+
+$conn = mysqli_connect($host, $user, $pass, $db, $port);
+if (!$conn) {
+    die("Koneksi gagal: " . mysqli_connect_error());
+}
+?>
+
+
+
+<?php
+/*
+
+phpMyAdmin wonderland_kids SQL
+
+INSERT INTO books (id_category, judul, isi_buku, gambar)
+VALUES
+
+(1,'Si Kancil dan Buaya','Cerita si kancil yang cerdik menipu buaya.','sikancil.png'),
+(1,'Malin Kundang','Kisah anak durhaka yang dikutuk menjadi batu.','malinkundang.png'),
+(1,'Tangkuban Perahu','Legenda terbentuknya Gunung Tangkuban Perahu.','tangkubanperahu.png'),
+(1,'Timun Mas','Kisah Timun Mas melawan raksasa.','timunmas.png'),
+(1,'Bawang Merah Bawang Putih','Cerita dua saudari dengan sifat berbeda.','bawangmerah.png'),
+(2,'Leo Si Singa','Singa pemberani yang suka menolong.','singa.png'),
+(2,'Gajah Baik Hati','Gajah membantu teman-temannya di hutan.','gajah.png'),
+(2,'Kelinci dan Kura-Kura','Perlombaan lari yang terkenal.','kelinci.png'),
+(2,'Burung Pipit','Petualangan burung kecil mencari makanan.','burung.png'),
+(2,'Panda Lucu','Panda yang suka bermain dengan teman-temannya.','panda.png'),
+(3,'Belajar Angka 1-10','Pengenalan angka untuk anak-anak.','angka1.png'),
+(3,'Menghitung Buah','Belajar berhitung menggunakan buah-buahan.','buah.png'),
+(3,'Angka di Kebun Binatang','Belajar angka sambil mengenal hewan.','angkahewan.png'),
+(4,'Mengenal Warna Merah','Belajar mengenal warna merah.','merah.png'),
+(4,'Mengenal Warna Biru','Belajar mengenal warna biru.','biru.png'),
+(4,'Mengenal Warna Kuning','Belajar mengenal warna kuning.','kuning.png'),
+(4,'Pelangi Indah','Belajar warna melalui pelangi.','pelangi.png');
+
+INSERT INTO quiz(id_book, pertanyaan, jawaban_benar)
+VALUES
+(1,'Siapa tokoh utama cerita?','Kancil'),
+(1,'Kancil menipu siapa?','Buaya'),
+(2,'Siapa yang menjadi batu?','Malin Kundang'),
+(4,'Siapa yang dikejar raksasa?','Timun Mas'),
+(6,'Hewan apakah Leo?','Singa'),
+(8,'Siapa yang menang lomba?','Kura-Kura');
+
+INSERT INTO rewards(nama_reward,jumlah_poin)
+VALUES
+('Stiker Bintang',50),
+('Lencana Pembaca',100),
+('Juara Dongeng',150),
+('Master Quiz',200),
+('Anak Pintar',300);
+
+INSERT INTO sound_game(nama_suara,file_audio,jawaban)
+VALUES
+('Singa','singa.mp3','Singa'),
+('Gajah','gajah.mp3','Gajah'),
+('Ayam','ayam.mp3','Ayam'),
+('Kucing','kucing.mp3','Kucing'),
+('Anjing','anjing.mp3','Anjing'),
+('Mobil','mobil.mp3','Mobil');
+
+INSERT INTO users(nama,password,poin_reward)
+VALUES
+('Deni','123',150),
+('Budi','123',80),
+('Siti','123',200),
+('Andi','123',50);
+
+*/
+?>
